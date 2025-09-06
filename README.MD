@@ -1,0 +1,24 @@
+# GitHub Repository Created from Terminal (Windows)
+
+This repository was created and pushed to GitHub using terminal commands on Windows.
+
+## What this demonstrates
+
+-   Creating a GitHub repository from the command line
+-   Using Git commands to initialize, add, commit, and push
+-   Working with GitHub CLI (gh) for repository management
+-   Windows PowerShell/Command Prompt Git workflow
+
+## Commands used
+
+1. `git init` - Initialize local repository
+2. `git add .` - Stage all files
+3. `git commit -m "message"` - Commit changes
+4. `gh repo create` - Create GitHub repository
+5. `git push -u origin main` - Push to GitHub
+
+## Repository Details
+
+-   **Repository Name**: github-repo-from-terminal-windows
+-   **Created**: Via terminal commands
+-   **Platform**: Windows
