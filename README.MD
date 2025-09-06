@@ -20,5 +20,7 @@ This repository was created and pushed to GitHub using terminal commands on Wind
 ## Repository Details
 
 -   **Repository Name**: github-repo-from-terminal-windows
+-   **GitHub URL**: https://github.com/cyberjj999/github-repo-from-terminal-windows
 -   **Created**: Via terminal commands
 -   **Platform**: Windows
+-   **Status**: ✅ Successfully created and pushed to GitHub
